@@ -1,5 +1,16 @@
 # KonOS
 
+> [!IMPORTANT]
+> **This legacy repository is archived.** Active project development has moved to
+> [KontikiOS](https://github.com/KontikiOS): start at
+> [KontikiOS/kontikios](https://github.com/KontikiOS/kontikios). The
+> [kernel repository](https://github.com/KontikiOS/kernel) tracks M2;
+> [hw-discovery](https://github.com/KontikiOS/hw-discovery) and
+> [edl-discovery](https://github.com/KontikiOS/edl-discovery) hold the
+> separated research. This archive is kept for historical source and context;
+> its hardware procedures are not current instructions. Private artifacts are
+> not included or hosted here.
+
 Исследование нативного Debian 13 ARM64 для ONYX BOOX Kon‑Tiki 2.
 Собственный `/init` и динамический Debian ARM64 проверены в QEMU;
 на читалке после RAM-пробы загрузился штатный Android. Нативный Debian
